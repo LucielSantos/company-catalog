@@ -1,4 +1,4 @@
-import Link from "next/link";
+import { Button } from "@/components/ui/button";
 
 export default function Home() {
   return (
@@ -36,12 +36,14 @@ export default function Home() {
             >
               Explorar Empresas
             </button>
-            <Link
+            <button
+              type="button"
               className="px-8 py-4 border-2 border-white/30 text-white font-semibold rounded-full hover:bg-white/10 transition-all duration-300 backdrop-blur-sm"
-              href="/theme"
             >
-              Ver Tema Demo
-            </Link>
+              Visualizar Catálogo
+            </button>
+
+            <Button>Shadcn UI Button</Button>
           </div>
         </div>
       </div>
