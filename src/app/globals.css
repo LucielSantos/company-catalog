@@ -67,18 +67,6 @@ body {
 }
 
 /* Utility Classes for Custom Variables */
-.bg-primary {
-  background-color: var(--color-primary);
-}
-
-.bg-primary-hover:hover {
-  background-color: var(--color-primary-hover);
-}
-
-.bg-secondary {
-  background-color: var(--color-secondary);
-}
-
 .bg-card {
   background-color: var(--color-card);
 }
@@ -91,8 +79,8 @@ body {
   color: var(--color-primary);
 }
 
-.text-secondary {
-  color: var(--color-secondary);
+.text-primary-hover:hover {
+  color: var(--color-primary-hover);
 }
 
 .text-foreground {
