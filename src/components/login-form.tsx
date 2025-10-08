@@ -106,7 +106,7 @@ export function LoginForm() {
           <Button
             type="submit"
             disabled={isLoading}
-            className="w-full gradient-primary text-white font-medium py-3 rounded-xl transition-all duration-200 transform hover:scale-[1.02] disabled:opacity-50"
+            className="w-full gradient-primary transition-all duration-200 transform hover:scale-[1.02] disabled:opacity-50"
           >
             {isLoading ? (
               <div className="flex items-center justify-center">
@@ -117,6 +117,8 @@ export function LoginForm() {
               "Entrar"
             )}
           </Button>
+
+          <Button>Entrar</Button>
         </form>
 
         {/* Social Login */}
