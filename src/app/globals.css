@@ -2,16 +2,9 @@
 
 @theme {
   --font-sans: var(--font-roboto);
-  --color-background: #ffffff;
-  --color-foreground: #0f172a;
-}
-
-@media (prefers-color-scheme: dark) {
-  @theme {
-    --color-background: #0f172a;
-    --color-foreground: #f8fafc;
-    --color-ring: #cbd5e1;
-  }
+  --color-background: #f8fafc;
+  --color-foreground: #1e293b;
+  --color-ring: #64748b;
 }
 
 body {
