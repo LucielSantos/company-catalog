@@ -2,15 +2,138 @@
 
 @theme {
   --font-sans: var(--font-roboto);
+
+  /* Primary Colors */
+  --color-primary: #8b5cf6;
+  --color-primary-hover: #7c3aed;
+  --color-primary-light: #a78bfa;
+  --color-primary-dark: #6d28d9;
+
+  /* Secondary Colors */
+  --color-secondary: #06b6d4;
+  --color-secondary-hover: #0891b2;
+  --color-secondary-light: #67e8f9;
+  --color-secondary-dark: #0e7490;
+
+  /* Background Colors */
   --color-background: #f8fafc;
+  --color-background-secondary: #f1f5f9;
+  --color-background-tertiary: #e2e8f0;
+
+  /* Card Colors */
+  --color-card: rgba(255, 255, 255, 0.8);
+  --color-card-hover: rgba(255, 255, 255, 0.9);
+  --color-card-border: rgba(255, 255, 255, 0.2);
+
+  /* Text Colors */
   --color-foreground: #1e293b;
-  --color-ring: #64748b;
+  --color-foreground-secondary: #475569;
+  --color-foreground-muted: #64748b;
+  --color-foreground-subtle: #94a3b8;
+
+  /* Border Colors */
+  --color-border: #e2e8f0;
+  --color-border-hover: #cbd5e1;
+  --color-border-focus: var(--color-primary);
+
+  /* Ring/Focus Colors */
+  --color-ring: var(--color-primary);
+  --color-ring-offset: #ffffff;
+
+  /* Status Colors */
+  --color-success: #10b981;
+  --color-warning: #f59e0b;
+  --color-error: #ef4444;
+  --color-info: var(--color-secondary);
+
+  /* Gradient Colors */
+  --gradient-primary: linear-gradient(
+    135deg,
+    var(--color-primary) 0%,
+    var(--color-secondary) 100%
+  );
+  --gradient-background: linear-gradient(
+    135deg,
+    #f8fafc 0%,
+    #f1f5f9 50%,
+    #e2e8f0 100%
+  );
 }
 
 body {
   background: var(--color-background);
   color: var(--color-foreground);
   font-family: var(--font-roboto);
+}
+
+/* Utility Classes for Custom Variables */
+.bg-primary {
+  background-color: var(--color-primary);
+}
+
+.bg-primary-hover:hover {
+  background-color: var(--color-primary-hover);
+}
+
+.bg-secondary {
+  background-color: var(--color-secondary);
+}
+
+.bg-card {
+  background-color: var(--color-card);
+}
+
+.bg-card-hover:hover {
+  background-color: var(--color-card-hover);
+}
+
+.text-primary {
+  color: var(--color-primary);
+}
+
+.text-secondary {
+  color: var(--color-secondary);
+}
+
+.text-foreground {
+  color: var(--color-foreground);
+}
+
+.text-foreground-secondary {
+  color: var(--color-foreground-secondary);
+}
+
+.text-foreground-muted {
+  color: var(--color-foreground-muted);
+}
+
+.border-primary {
+  border-color: var(--color-primary);
+}
+
+.border-secondary {
+  border-color: var(--color-secondary);
+}
+
+.border-default {
+  border-color: var(--color-border);
+}
+
+.ring-primary {
+  --tw-ring-color: var(--color-ring);
+}
+
+.ring-primary:focus {
+  --tw-ring-color: var(--color-ring);
+  --tw-ring-offset-color: var(--color-ring-offset);
+}
+
+.gradient-primary {
+  background: var(--gradient-primary);
+}
+
+.gradient-background {
+  background: var(--gradient-background);
 }
 
 /* Animações personalizadas */
