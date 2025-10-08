@@ -117,8 +117,6 @@ export function LoginForm() {
               "Entrar"
             )}
           </Button>
-
-          <Button>Entrar</Button>
         </form>
 
         {/* Social Login */}
