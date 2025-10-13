@@ -17,7 +17,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="pt-br">
+    <html lang="pt-BR">
       <body className={`${roboto.variable} antialiased`}>
         <div className="min-h-screen gradient-background relative overflow-hidden">
           {/* Subtle Background Effects */}
